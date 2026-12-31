@@ -1,5 +1,5 @@
-<div class="topnav" id="myTopnav">
+<nav class="topnav" id="myTopnav">
   {% for item in site.nav %}
-    <a href="{{ site.baseurl }}{{ item.link }}">{{ item.name }}</a>
+    <a {% if page.url == item.link %}class="active" aria-current="page" {% endif %}href="{{ site.baseurl }}{{ item.link }}">{{ item.name }}</a>
   {% endfor %}
-</div>
+</nav>

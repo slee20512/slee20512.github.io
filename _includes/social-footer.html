@@ -1,7 +1,7 @@
 <div class="rounded-social-buttons">
 
 {%- if site.email -%}
-<a title="{{ _locale_string_email }}"
+<a title="Email" aria-label="Email"
 class="social-button email" itemprop="email"
 href="mailto:{{ site.email | encode_email }}" target="_blank">
 <i class="far fa-envelope"></i>
@@ -9,7 +9,7 @@ href="mailto:{{ site.email | encode_email }}" target="_blank">
 {%- endif -%}
 
 {%- if site.linkedin -%}
-<a title="{{ _locale_string_follow | replace: '[NAME]', 'LinkedIn' }}"
+<a title="LinkedIn" aria-label="LinkedIn"
 class="social-button linkedin"
 href="https://www.linkedin.com/in/{{ site.linkedin }}" itemprop="sameAs"
 target="_blank">
@@ -18,7 +18,7 @@ target="_blank">
 {%- endif -%}
 
 {%- if site.github -%}
-<a title="{{ _locale_string_follow | replace: '[NAME]', 'GitHub' }}"
+<a title="GitHub" aria-label="GitHub"
 class="social-button github"
 href="https://www.github.com/{{ site.github }}" itemprop="sameAs"
 target="_blank">
@@ -36,7 +36,7 @@ target="_blank">
 {%- endif -%}
 
 {% if site.googlescholar %}
-  <a href="{{ site.googlescholar }}" target="_blank" title="Google Scholar">
+  <a class="social-button scholar" href="{{ site.googlescholar }}" target="_blank" title="Google Scholar" aria-label="Google Scholar">
     <i class="ai ai-google-scholar"></i>
   </a>
 {% endif %}
