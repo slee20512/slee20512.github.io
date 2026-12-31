@@ -209,7 +209,7 @@ article {
 
 article strong,
 article b {
-  font-weight: 1050;                  /* stronger than 700, if your font supports it */
+  font-weight: 700;
   color: #000000;                    /* full black for clear contrast */
   letter-spacing: 0.1px;             /* keeps it crisp */
   text-rendering: optimizeLegibility;
@@ -307,5 +307,44 @@ article p {
 @media (prefers-color-scheme: dark) {
   .curiosity-page p {
     color: lighten($text-color-dark, 10%);
+  }
+}
+
+/* === Section headings, lists and dark-mode links === */
+.post-description {
+  font-family: "Lato", "Helvetica Neue", Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+article h2 {
+  clear: both;
+  font-size: 1.4rem;
+  margin-top: 1.6em;
+  margin-bottom: 0.3em;
+}
+
+article h3 {
+  font-size: 1.1rem;
+  margin-top: 1em;
+}
+
+article li {
+  max-width: 720px;
+  margin-bottom: 0.6em;
+}
+
+@media (prefers-color-scheme: dark) {
+  a,
+  .topnav a:hover {
+    color: #7fd19a;
+  }
+
+  article,
+  .curiosity-page p {
+    color: #d5dae1;
+  }
+
+  .post-headline {
+    color: #f5f5f5;
   }
 }

@@ -11,24 +11,22 @@ nav:
     link: /research/
   - name: "Curiosity"
     link: /curiosity/
-  - name: "Life outside academia"
-    link: /lifeoutsideacademia/
+  - name: "CV"
+    link: /assets/files/Seojin_Lee_Resume.pdf
+  # Add back once _pages/lifeoutsideacademia.md exists:
+  # - name: "Life outside academia"
+  #   link: /lifeoutsideacademia/
 
 
 baseurl: ""    # empty because this is your main site, not inside a subfolder
 url: "https://slee20512.github.io"
 email: seojinl@stanford.edu
 
-# Pagination
-paginate: 4
-permalink: /blog/:year/:title/
-paginate_path: /blog/page:num/
-
 # Social media links in footer
 googlescholar: "https://scholar.google.com/citations?user=yzh-miEAAAAJ&hl=en"
-linkedin: "/seojin-lee-95b76b223/"
+linkedin: "seojin-lee-95b76b223"
 # stackoverflow: "#"
-github: "https://github.com/slee20512"
+github: "slee20512"
 # researchgate: "#"
 # orcid: "#"
 # quora: "#"
@@ -54,19 +52,6 @@ compress_html:
   profile: false
   startings: []
 
-#collection
-collections:
-  projects:
-    output: true
-    permalink: /projects/:name/
-    order:
-      - shortProject.md
-      - longerProjectTitle.md
-      - redirect.md
-      - project4.md
-      - project5.md
-      - project6.md
-
 sass:
   sass_dir: /assets/css/_sass
   style: compressed
@@ -80,6 +65,5 @@ exclude:
 
 plugins:
   - jekyll-seo-tag
-  - jekyll-paginate
   - jekyll-email-protect
   - jekyll-target-blank
