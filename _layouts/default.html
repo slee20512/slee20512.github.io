@@ -1,54 +1,21 @@
----
-# layout: compress
----
 <!DOCTYPE html>
 <html lang="en">
-
-    <head>
-        <meta charset="utf-8">
-        <meta content="width=device-width, initial-scale=1" name="viewport">
-        <link rel="stylesheet" href="{{site.baseurl}}/assets/css/main.css">
-
-        {% seo %}
-
-        {% include favicon.html %}
-
-        {% include mathjax.html %}
-
-        <!-- Load fontawesome here for faster loadtimes: https://stackoverflow.com/a/35880730/9523246 -->
-        <script type="text/javascript"> (function() { var css = document.createElement('link'); css.href = 'https://use.fontawesome.com/releases/v6.7.2/css/all.css'; css.rel = 'stylesheet'; css.type = 'text/css'; document.getElementsByTagName('head')[0].appendChild(css); })(); </script>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
-    </head>
-
-    <body>
-        <header>
-            <h1 class="post-headline">{{site.title}}</h1>
-            <p class="post-description">{{site.description}}</p>
-            {% include navigation.html %}
-        </header>
-
-        <main>
-            <article>
-                {{ content }}
-            </article>
-        </main>
-
-        <footer>
-          <p class="copy">
-            <small> &copy; {{site.title}} {{ site.time | date: '%Y' }}
-                    | Powered by Jekyll and
-                    <a target="_blank" href="https://github.com/jitinnair1/gradfolio/">Gradfolio</a>.
-                    Last updated on {{ site.time | date_to_long_string }}
-            </small>
-          </p>
-
-        {% include social-footer.html %}
-
-        </footer>
-
-        {% include analytics.html %}
-
-    </body>
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7d0a1f">
+  {% if page.goto %}<meta http-equiv="refresh" content="0; url={{ page.goto }}">{% endif %}
+  <link rel="icon" type="image/svg+xml" href="/assets/images/brand/icon.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  {% seo %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% include sidebar.html %}
+<main id="main">
+{{ content }}
+</main>
+<footer>&copy; {{ site.time | date: '%Y' }} Seojin Lee. Last updated {{ site.time | date_to_long_string }}.</footer>
+{% include analytics.html %}
+</body>
 </html>

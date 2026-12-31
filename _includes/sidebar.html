@@ -1,0 +1,22 @@
+<header class="side">
+  <img src="/assets/images/profile_photo.jpg" alt="Seojin Lee" width="700" height="700">
+  <div>
+    {% if page.url == "/" %}<h1 class="name"><a href="/">Seojin Lee</a></h1>{% else %}<div class="name"><a href="/">Seojin Lee</a></div>{% endif %}
+    <p>Ph.D. student, Department of Psychology, Stanford University</p>
+  </div>
+  <nav class="menu" aria-label="Main">
+    <a href="/#about">About</a>
+    <a href="/#news">News</a>
+    <a href="/#research">Research</a>
+    <a href="/#publications">Publications</a>
+    <a href="/#talks">Talks</a>
+    <a href="/curiosity/"{% if page.url == "/curiosity/" %} aria-current="page"{% endif %}>Curiosity</a>
+    <a href="/assets/files/Seojin_Lee_Resume.pdf">CV</a>
+  </nav>
+  <nav class="out" aria-label="Contact and profiles">
+    <a href="mailto:{{ site.email }}">Email</a>
+    <a href="{{ site.googlescholar }}">Google Scholar</a>
+    <a href="https://github.com/{{ site.github }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
+  </nav>
+</header>
