@@ -8,9 +8,9 @@ published: true
 ---
 
 {% capture md %}
-Hi, I’m **Seojin Lee**, a Ph.D. student in the **Department of Psychology at Stanford University**, jointly advised by [Dr. Dan Yamins](https://stanford.edu/~yamins/) and [Dr. Kalanit Grill-Spector](https://psychology.stanford.edu/people/kalanit-grill-spector).
+Hi, I’m **Seojin Lee**, a Ph.D. student in the **Department of Psychology at Stanford University**, jointly advised by [Prof. Dan Yamins](https://stanford.edu/~yamins/) and [Prof. Kalanit Grill-Spector](https://psychology.stanford.edu/people/kalanit-grill-spector).
 
-I’m interested in the **developmental origins of visual representations**: what a system needs, at minimum, to acquire the organization and abilities of human vision. I build neural networks that learn under biological constraints, such as cortical topography, to test which ingredients are sufficient.
+I’m interested in the **developmental origins of visual representations**, which tries to answer questions about what a system needs to acquire the organization and abilities of human vision. I build artificial neural networks that learn under biological constraints, such as cortical topography, to test which components are sufficient.
 
 Currently, I study the organizing principles of the developing visual system, focusing on how the brain begins to structure itself even before visual experience. I model retinal waves as a potential driving force for optimizing neural wiring and feature learning. To do this, I use [topographic deep artificial neural networks (TDANNs)](https://github.com/neuroailab/TDANN) that simulate cortical organization across layers, aiming to understand how early retinal activity may support both efficient wiring and useful visual representations. 
 
